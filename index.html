@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nabil Berrehouma | Computer Science Lecturer, Researcher & Full-Stack Architect</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-xl font-bold tracking-tight text-sky-400">
+        Nabil<span class="text-slate-100">.Berrehouma</span>
+      </a>
+      <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-sky-400 transition">Profile</a>
+        <a href="#lessons" class="hover:text-sky-400 transition">Lessons & Playgrounds</a>
+        <a href="#cv" class="hover:text-sky-400 transition">Curriculum Vitae</a>
+        <a href="#publications" class="hover:text-sky-400 transition">Research</a>
+      </nav>
+      <a href="assets/CV_Nabil_Berrehouma.pdf" target="_blank"
+         class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs px-4 py-2 rounded-lg transition">
+        <i class="fa-solid fa-file-pdf mr-1"></i> Download CV
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-16 md:py-24 border-b border-slate-800">
+    <div class="grid md:grid-cols-3 gap-10 items-center">
+      <div class="md:col-span-2 space-y-5">
+        <div class="inline-flex items-center space-x-2 bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-semibold px-3 py-1 rounded-full">
+          <span>Assistant Professor (Maître Assistant A) • Univ. 8 Mai 1945 Guelma</span>
+        </div>
+        <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+          Bridging <span class="text-sky-400">Systems Engineering</span>, AI & Pedagogical Innovation.
+        </h1>
+        <p class="text-slate-300 text-lg leading-relaxed">
+          Computer Science lecturer and researcher with 18+ years in higher education and 20+ years in software & network architecture. National Commission Member for <strong>University 4.0 (WP1 Lead)</strong>, local coordinator for <strong>ERASMUS+ LEADS</strong>, and program head for <strong>ISIL & RTW</strong> tracks.
+        </p>
+        <!-- Social & Academic Links -->
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="https://github.com/YOUR_USERNAME" target="_blank" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium flex items-center gap-2 transition">
+            <i class="fa-brands fa-github text-lg"></i> GitHub
+          </a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium flex items-center gap-2 transition">
+            <i class="fa-brands fa-linkedin text-sky-400 text-lg"></i> LinkedIn
+          </a>
+          <a href="https://scholar.google.com" target="_blank" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium flex items-center gap-2 transition">
+            <i class="fa-solid fa-graduation-cap text-emerald-400 text-lg"></i> Google Scholar
+          </a>
+          <a href="mailto:berrehouma.nabil@univ-guelma.dz" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium flex items-center gap-2 transition">
+            <i class="fa-solid fa-envelope text-amber-400 text-lg"></i> Email
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Technical Matrix Card -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4 shadow-xl">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-sky-400">Core Stack & Lab Ecosystem</h2>
+        <div class="space-y-3 text-sm">
+          <div>
+            <span class="text-slate-400 block text-xs">Full-Stack & Cloud</span>
+            <p class="font-medium">MERN (React, Node, Express, MongoDB), Vue, Angular, Oracle, MySQL, AWS, Firebase</p>
+          </div>
+          <div>
+            <span class="text-slate-400 block text-xs">Systems, Virtualization & Net</span>
+            <p class="font-medium">Linux (Ubuntu), x86 NASM, Docker, Proxmox VE, LXC, Cisco, Scapy</p>
+          </div>
+          <div>
+            <span class="text-slate-400 block text-xs">AI, Parallel & Robotics</span>
+            <p class="font-medium">Ollama, ChromaDB (RAG), CUDA, OpenMP, ROS 2, Gazebo, TurtleBot 4</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Lessons & Playgrounds Section -->
+  <section id="lessons" class="max-w-6xl mx-auto px-6 py-16 border-b border-slate-800">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+      <div>
+        <h2 class="text-3xl font-bold">Teaching Modules & Interactive Playgrounds</h2>
+        <p class="text-slate-400 mt-1">Select any course card to access lecture PDFs, GitHub lab repositories, and live runnable sandboxes.</p>
+      </div>
+      <!-- Category Filter -->
+      <div id="category-filters" class="flex flex-wrap gap-2"></div>
+    </div>
+
+    <!-- Cards Grid -->
+    <div id="lessons-grid" class="grid md:grid-cols-2 gap-6"></div>
+  </section>
+
+  <!-- Full Curriculum Vitae Section -->
+  <section id="cv" class="max-w-6xl mx-auto px-6 py-16 border-b border-slate-800">
+    <h2 class="text-3xl font-bold mb-10">Curriculum Vitae</h2>
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Left Column: Leadership & Academic Roles -->
+      <div class="space-y-6">
+        <h3 class="text-xl font-semibold text-sky-400 flex items-center gap-2">
+          <i class="fa-solid fa-briefcase"></i> Academic & National Leadership
+        </h3>
+
+        <div class="border-l-2 border-sky-500 pl-4 space-y-5">
+          <div>
+            <span class="text-xs text-sky-400 font-semibold">2026 – Present</span>
+            <h4 class="font-bold text-base">National Commission for University 4.0 (CNTU 4.0)</h4>
+            <p class="text-sm text-slate-300">Appointed Commission Member & Work Package 1 Lead (<em>Transition vers la pédagogie 4.0</em>). Author of the national strategic report and 3-year pedagogical roadmap.</p>
+          </div>
+          <div>
+            <span class="text-xs text-sky-400 font-semibold">2025 – Present</span>
+            <h4 class="font-bold text-base">ERASMUS+ CBHE LEADS Project — Local Coordinator & Moodle Admin</h4>
+            <p class="text-sm text-slate-300">University of 8 Mai 1945 Guelma. Digital team member designing DigComp v2 certification guides, placement tests, and Moodle question banks.</p>
+          </div>
+          <div>
+            <span class="text-xs text-sky-400 font-semibold">2008 – Present</span>
+            <h4 class="font-bold text-base">Assistant Professor (Enseignant Chercheur) & Program Head</h4>
+            <p class="text-sm text-slate-300">Department of Computer Science, Univ. of Guelma. Program Coordinator (<em>Responsable du parcours</em>) for <strong>ISIL</strong> and <strong>RTW</strong>; adjunct lecturer at UFC (Master 1 Systems & Networks).</p>
+          </div>
+          <div>
+            <span class="text-xs text-slate-400 font-semibold">2011 – 2016</span>
+            <h4 class="font-bold text-base">Head of Computer Science Department (Chef de Département)</h4>
+            <p class="text-sm text-slate-300">University of 8 Mai 1945 Guelma (previously Deputy Head for Pedagogy, 2009–2010, and C2I Certification Coordinator from 2015).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Education & Selected Publications -->
+      <div class="space-y-6">
+        <h3 class="text-xl font-semibold text-sky-400 flex items-center gap-2">
+          <i class="fa-solid fa-graduation-cap"></i> Education & Qualifications
+        </h3>
+        <div class="border-l-2 border-slate-700 pl-4 space-y-4">
+          <div>
+            <span class="text-xs text-slate-400">2009 – 2014 • Université Constantine 2</span>
+            <h4 class="font-bold text-sm">Doctoral Research (Thésard en Informatique)</h4>
+            <p class="text-xs text-slate-300">Modeling and verification of embedded systems in UML and SystemC.</p>
+          </div>
+          <div>
+            <span class="text-xs text-slate-400">2005 – 2007 • Université de Béjaïa</span>
+            <h4 class="font-bold text-sm">Magister in Computer Science — Distributed Systems & Networks</h4>
+            <p class="text-xs text-slate-300">Thesis: <em>Information flow control for web services</em>.</p>
+          </div>
+          <div>
+            <span class="text-xs text-slate-400">2000 – 2004 • Université de Batna</span>
+            <h4 class="font-bold text-sm">State Engineer in Computer Science (Ingénieur d'État) — Valedictorian (Major de promotion)</h4>
+            <p class="text-xs text-slate-300">Industrial Computing option. PFE: Network intrusion detection using Aglet mobile agents.</p>
+          </div>
+        </div>
+
+        <h3 id="publications" class="text-xl font-semibold text-sky-400 pt-4 flex items-center gap-2">
+          <i class="fa-solid fa-book-open"></i> Selected Publications & Talks
+        </h3>
+        <ul class="space-y-3 text-xs text-slate-300 list-disc pl-5">
+          <li><strong>Berrehouma, N.</strong> (2026). <em>Plenary Keynote: Transitioning Toward University 4.0</em>, National Conference, Institut des Télécommunications, Univ. of Guelma.</li>
+          <li><strong>Berrehouma, N.</strong> et al. (2026). <em>Critical Evaluation of Arabic Manuscript OCR Platforms (Kalima OCR)</em>.</li>
+          <li><strong>Berrehouma, N.</strong>, Chaoui, A., Bourennane, E. (2014). <em>A Model Driven Engineering Approach for SoC Design with ArchC/SystemC</em>, 3rd Int. Symposium on Modelling and Implementation of Complex Systems.</li>
+          <li><strong>Berrehouma, N.</strong>, Bourennane, E., Chaoui, A., Labbani, O. (2011). <em>Visual Tool for SystemC Functional MPSoC Design</em>, CAINE'11, Hawaii, USA.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-center text-xs text-slate-500">
+    © 2026 Nabil Berrehouma • Hosted on GitHub Pages • Département d'Informatique, Université 8 Mai 1945 Guelma
+  </footer>
+
+  <!-- Interactive Lesson & Playground Modal -->
+  <div id="lesson-modal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-5xl w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-slate-800 flex justify-between items-center">
+        <div>
+          <span id="modal-category" class="text-xs font-semibold text-sky-400 uppercase"></span>
+          <h3 id="modal-title" class="text-xl font-bold"></h3>
+        </div>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 overflow-y-auto space-y-6">
+        <p id="modal-desc" class="text-sm text-slate-300"></p>
+
+        <!-- Resources & GitHub Links -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Course Materials & Repositories</h4>
+          <div id="modal-resources" class="grid sm:grid-cols-2 gap-3"></div>
+        </div>
+
+        <!-- Embedded Live Playground -->
+        <div>
+          <div class="flex justify-between items-center mb-2">
+            <h4 id="modal-playground-title" class="text-xs font-bold uppercase tracking-wider text-emerald-400"></h4>
+            <span class="text-[11px] text-slate-400">Interactive Sandbox — Edit & Run Live</span>
+          </div>
+          <div class="w-full h-[420px] rounded-xl overflow-hidden border border-slate-700 bg-slate-950">
+            <iframe id="modal-iframe" src="" class="w-full h-full border-0" loading="lazy" allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking" sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Lesson Data & Render Cards -->
+  <script src="js/lessons-data.js"></script>
+  <script>
+    const grid = document.getElementById('lessons-grid');
+    const filterContainer = document.getElementById('category-filters');
+    let activeCategory = 'All';
+
+    function renderFilters() {
+      const categories = ['All', ...new Set(LESSONS_DATA.map(l => l.category))];
+      filterContainer.innerHTML = categories.map(cat => `
+        <button onclick="setFilter('${cat}')"
+          class="px-3 py-1.5 rounded-lg text-xs font-medium transition ${
+            activeCategory === cat
+              ? 'bg-sky-500 text-slate-950 font-semibold'
+              : 'bg-slate-800 text-slate-300 hover:bg-slate-700'
+          }">
+          ${cat}
+        </button>
+      `).join('');
+    }
+
+    function setFilter(cat) {
+      activeCategory = cat;
+      renderFilters();
+      renderCards();
+    }
+
+    function renderCards() {
+      const filtered = activeCategory === 'All'
+        ? LESSONS_DATA
+        : LESSONS_DATA.filter(l => l.category === activeCategory);
+
+      grid.innerHTML = filtered.map(lesson => `
+        <div onclick="openModal('${lesson.id}')"
+          class="group cursor-pointer bg-slate-900 border border-slate-800 hover:border-sky-500/60 rounded-2xl p-6 transition flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="flex justify-between items-center text-xs mb-3">
+              <span class="text-sky-400 font-semibold">${lesson.category}</span>
+              <span class="text-slate-400 bg-slate-800 px-2.5 py-0.5 rounded-full">${lesson.level}</span>
+            </div>
+            <h3 class="text-xl font-bold group-hover:text-sky-400 transition mb-2">${lesson.title}</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-4">${lesson.description}</p>
+          </div>
+          <div>
+            <div class="flex flex-wrap gap-2 mb-4">
+              ${lesson.tags.map(t => `<span class="text-[11px] bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md">${t}</span>`).join('')}
+            </div>
+            <div class="pt-3 border-t border-slate-800 flex justify-between items-center text-xs font-semibold text-sky-400">
+              <span><i class="fa-solid fa-play mr-1.5"></i> Open Resources & Live Playground</span>
+              <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition"></i>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openModal(id) {
+      const lesson = LESSONS_DATA.find(l => l.id === id);
+      if (!lesson) return;
+
+      document.getElementById('modal-category').textContent = `${lesson.category} • ${lesson.level}`;
+      document.getElementById('modal-title').textContent = lesson.title;
+      document.getElementById('modal-desc').textContent = lesson.description;
+      document.getElementById('modal-playground-title').textContent = lesson.playgroundTitle;
+      document.getElementById('modal-iframe').src = lesson.playgroundUrl;
+
+      const resHtml = [
+        `<a href="${lesson.repoUrl}" target="_blank" class="flex items-center gap-3 p-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold transition">
+          <i class="fa-brands fa-github text-lg text-white"></i>
+          <span>Source Code & Labs Repository</span>
+        </a>`,
+        ...lesson.resources.map(r => `
+          <a href="${r.url}" target="_blank" class="flex items-center gap-3 p-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold transition">
+            <i class="fa-solid fa-file-arrow-down text-lg text-sky-400"></i>
+            <span>${r.label}</span>
+          </a>
+        `)
+      ].join('');
+
+      document.getElementById('modal-resources').innerHTML = resHtml;
+      document.getElementById('lesson-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('lesson-modal').classList.add('hidden');
+      document.getElementById('modal-iframe').src = ''; // Stop sandbox execution when closed
+    }
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    renderFilters();
+    renderCards();
+  </script>
+</body>
+</html>
